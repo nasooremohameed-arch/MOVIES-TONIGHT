@@ -33,9 +33,7 @@
 
 <main>
 
-<!-- =====================================================
-     MOVIES PAGE
-===================================================== -->
+<!-- MOVIES PAGE (movie rows are loaded by movies-api.js) -->
 
 <section class="page active-page" id="moviesPage">
 
@@ -53,24 +51,17 @@
             </p>
 
             <div class="hero-buttons">
-
                 <button class="main-button" id="startWatching" type="button">
                     ▶ <span data-i18n="startWatching">Start Watching</span>
                 </button>
-
                 <button class="secondary-button" id="watchTogetherHome" type="button">
                     👥 <span data-i18n="watchTogether">Watch Together</span>
                 </button>
-
             </div>
         </div>
     </section>
 
-
-    <!-- SEARCH -->
-
     <section class="movies search-section">
-
         <div class="section-header">
             <div>
                 <span class="section-label" data-i18n="discover">DISCOVER</span>
@@ -80,7 +71,6 @@
 
         <div class="search-wrapper">
             <span class="search-icon">⌕</span>
-
             <input
                 class="search-input"
                 id="searchInput"
@@ -90,900 +80,40 @@
                 autocomplete="off"
             >
         </div>
-
-    </section>
-
-
-    <!-- TRENDING -->
-
-    <section class="movies">
-
-        <div class="section-header">
-
-            <div>
-                <span class="section-label" data-i18n="popular">POPULAR</span>
-                <h2 data-i18n="trendingNow">Trending Now</h2>
-            </div>
-
-            <button class="view-all-button" type="button" data-i18n="viewAll">
-                View All →
-            </button>
-
-        </div>
-
-
-        <div class="movie-list">
-
-            <article class="movie-card">
-                <div
-                    class="movie-image movie-bg-one"
-                    data-title="Big Buck Bunny"
-                    data-video="https://download.blender.org/demo/movies/BBB/BBB-60fps-1080p.mp4"
-                >
-                    <span class="movie-icon">🐰</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button
-                            type="button"
-                            class="play-movie"
-                            data-title="Big Buck Bunny"
-                            data-video="https://download.blender.org/demo/movies/BBB/BBB-60fps-1080p.mp4"
-                        >
-                            ▶
-                        </button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Big Buck Bunny</h3>
-                    <p>⭐ 8.5 <span>•</span> 2008</p>
-                </div>
-            </article>
-
-
-            <article class="movie-card">
-                <div
-                    class="movie-image movie-bg-two"
-                    data-title="Sintel"
-                    data-video="https://download.blender.org/durian/trailer/sintel_trailer-480p.mp4"
-                >
-                    <span class="movie-icon">🎬</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button
-                            type="button"
-                            class="play-movie"
-                            data-title="Sintel"
-                            data-video="https://download.blender.org/durian/trailer/sintel_trailer-480p.mp4"
-                        >
-                            ▶
-                        </button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Sintel</h3>
-                    <p>⭐ 8.2 <span>•</span> 2010</p>
-                </div>
-            </article>
-
-
-            <article class="movie-card">
-                <div
-                    class="movie-image movie-bg-three"
-                    data-title="Tears of Steel"
-                    data-video="https://download.blender.org/demo/movies/ToS/tears_of_steel_1080p.mov"
-                >
-                    <span class="movie-icon">🤖</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button
-                            type="button"
-                            class="play-movie"
-                            data-title="Tears of Steel"
-                            data-video="https://download.blender.org/demo/movies/ToS/tears_of_steel_1080p.mov"
-                        >
-                            ▶
-                        </button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Tears of Steel</h3>
-                    <p>⭐ 8.0 <span>•</span> 2012</p>
-                </div>
-            </article>
-
-
-            <article class="movie-card">
-                <div
-                    class="movie-image movie-bg-four"
-                    data-title="Elephants Dream"
-                    data-video="https://download.blender.org/ED/ed_1024.avi"
-                >
-                    <span class="movie-icon">🐘</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button
-                            type="button"
-                            class="play-movie"
-                            data-title="Elephants Dream"
-                            data-video="https://download.blender.org/ED/ed_1024.avi"
-                        >
-                            ▶
-                        </button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Elephants Dream</h3>
-                    <p>⭐ 7.9 <span>•</span> 2006</p>
-                </div>
-            </article>
-
-        </div>
-    </section>
-
-
-    <!-- ACTION -->
-
-    <section class="movies">
-
-        <div class="section-header">
-            <div>
-                <span class="section-label">GENRE</span>
-                <h2 data-i18n="action">Action</h2>
-            </div>
-        </div>
-
-        <div class="movie-list">
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-three">
-                    <span class="movie-icon">💥</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Action Night</h3>
-                    <p>⭐ 8.4 <span>•</span> 2026</p>
-                </div>
-            </article>
-
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-one">
-                    <span class="movie-icon">🔥</span>
-                    <span class="movie-quality">4K</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Final Mission</h3>
-                    <p>⭐ 8.1 <span>•</span> 2026</p>
-                </div>
-            </article>
-
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-two">
-                    <span class="movie-icon">⚔️</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Last Warrior</h3>
-                    <p>⭐ 8.0 <span>•</span> 2025</p>
-                </div>
-            </article>
-
-        </div>
-    </section>
-
-
-    <!-- ROMANCE -->
-
-    <section class="movies">
-
-        <div class="section-header">
-            <div>
-                <span class="section-label">GENRE</span>
-                <h2 data-i18n="romance">Romance</h2>
-            </div>
-        </div>
-
-        <div class="movie-list">
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-five">
-                    <span class="movie-icon">❤️</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Forever Love</h3>
-                    <p>⭐ 8.9 <span>•</span> 2026</p>
-                </div>
-            </article>
-
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-six">
-                    <span class="movie-icon">💞</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Two Hearts</h3>
-                    <p>⭐ 8.6 <span>•</span> 2025</p>
-                </div>
-            </article>
-
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-one">
-                    <span class="movie-icon">🌹</span>
-                    <span class="movie-quality">4K</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Love Tonight</h3>
-                    <p>⭐ 8.3 <span>•</span> 2026</p>
-                </div>
-            </article>
-
-        </div>
-    </section>
-
-
-    <!-- HORROR -->
-
-    <section class="movies">
-
-        <div class="section-header">
-            <div>
-                <span class="section-label">GENRE</span>
-                <h2 data-i18n="horror">Horror</h2>
-            </div>
-        </div>
-
-        <div class="movie-list">
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-two">
-                    <span class="movie-icon">👻</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Dark House</h3>
-                    <p>⭐ 8.0 <span>•</span> 2026</p>
-                </div>
-            </article>
-
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-four">
-                    <span class="movie-icon">🩸</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Night Fear</h3>
-                    <p>⭐ 7.8 <span>•</span> 2025</p>
-                </div>
-            </article>
-
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-three">
-                    <span class="movie-icon">😈</span>
-                    <span class="movie-quality">4K</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>The Unknown</h3>
-                    <p>⭐ 8.2 <span>•</span> 2026</p>
-                </div>
-            </article>
-
-        </div>
-    </section>
-
-
-    <!-- COMEDY -->
-
-    <section class="movies">
-
-        <div class="section-header">
-            <div>
-                <span class="section-label">GENRE</span>
-                <h2 data-i18n="comedy">Comedy</h2>
-            </div>
-        </div>
-
-        <div class="movie-list">
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-five">
-                    <span class="movie-icon">😂</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Crazy Weekend</h3>
-                    <p>⭐ 8.5 <span>•</span> 2026</p>
-                </div>
-            </article>
-
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-six">
-                    <span class="movie-icon">🤣</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Funny Life</h3>
-                    <p>⭐ 8.1 <span>•</span> 2025</p>
-                </div>
-            </article>
-
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-one">
-                    <span class="movie-icon">🎉</span>
-                    <span class="movie-quality">4K</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Party Time</h3>
-                    <p>⭐ 8.3 <span>•</span> 2026</p>
-                </div>
-            </article>
-
-        </div>
-    </section>
-
-
-    <!-- DRAMA -->
-
-    <section class="movies">
-
-        <div class="section-header">
-            <div>
-                <span class="section-label">GENRE</span>
-                <h2 data-i18n="drama">Drama</h2>
-            </div>
-        </div>
-
-        <div class="movie-list">
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-four">
-                    <span class="movie-icon">🎭</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Broken Dreams</h3>
-                    <p>⭐ 8.8 <span>•</span> 2026</p>
-                </div>
-            </article>
-
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-three">
-                    <span class="movie-icon">🌧️</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>One More Day</h3>
-                    <p>⭐ 8.4 <span>•</span> 2025</p>
-                </div>
-            </article>
-
-        </div>
-    </section>
-
-
-    <!-- SCI-FI -->
-
-    <section class="movies">
-
-        <div class="section-header">
-            <div>
-                <span class="section-label">GENRE</span>
-                <h2 data-i18n="sciFi">Sci-Fi</h2>
-            </div>
-        </div>
-
-        <div class="movie-list">
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-three">
-                    <span class="movie-icon">🚀</span>
-                    <span class="movie-quality">4K</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Beyond Space</h3>
-                    <p>⭐ 9.0 <span>•</span> 2026</p>
-                </div>
-            </article>
-
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-two">
-                    <span class="movie-icon">👽</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Unknown Planet</h3>
-                    <p>⭐ 8.5 <span>•</span> 2025</p>
-                </div>
-            </article>
-
-        </div>
-    </section>
-
-
-    <!-- THRILLER -->
-
-    <section class="movies">
-
-        <div class="section-header">
-            <div>
-                <span class="section-label">GENRE</span>
-                <h2 data-i18n="thriller">Thriller</h2>
-            </div>
-        </div>
-
-        <div class="movie-list">
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-four">
-                    <span class="movie-icon">🔪</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Hidden Truth</h3>
-                    <p>⭐ 8.7 <span>•</span> 2026</p>
-                </div>
-            </article>
-
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-one">
-                    <span class="movie-icon">🕵️</span>
-                    <span class="movie-quality">4K</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Last Secret</h3>
-                    <p>⭐ 8.4 <span>•</span> 2025</p>
-                </div>
-            </article>
-
-        </div>
-    </section>
-
-
-    <!-- ADVENTURE -->
-
-    <section class="movies">
-
-        <div class="section-header">
-            <div>
-                <span class="section-label">GENRE</span>
-                <h2 data-i18n="adventure">Adventure</h2>
-            </div>
-        </div>
-
-        <div class="movie-list">
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-five">
-                    <span class="movie-icon">🗺️</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Lost World</h3>
-                    <p>⭐ 8.6 <span>•</span> 2026</p>
-                </div>
-            </article>
-
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-six">
-                    <span class="movie-icon">🏔️</span>
-                    <span class="movie-quality">4K</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Into The Wild</h3>
-                    <p>⭐ 8.2 <span>•</span> 2025</p>
-                </div>
-            </article>
-
-        </div>
-    </section>
-
-
-    <!-- ANIMATION -->
-
-    <section class="movies">
-
-        <div class="section-header">
-            <div>
-                <span class="section-label">GENRE</span>
-                <h2 data-i18n="animation">Animation</h2>
-            </div>
-        </div>
-
-        <div class="movie-list">
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-one">
-                    <span class="movie-icon">🐻</span>
-                    <span class="movie-quality">4K</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Magic Forest</h3>
-                    <p>⭐ 9.1 <span>•</span> 2026</p>
-                </div>
-            </article>
-
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-two">
-                    <span class="movie-icon">🦊</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Little Heroes</h3>
-                    <p>⭐ 8.8 <span>•</span> 2025</p>
-                </div>
-            </article>
-
-        </div>
-    </section>
-
-
-    <!-- FAMILY -->
-
-    <section class="movies">
-
-        <div class="section-header">
-            <div>
-                <span class="section-label">GENRE</span>
-                <h2 data-i18n="family">Family</h2>
-            </div>
-        </div>
-
-        <div class="movie-list">
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-five">
-                    <span class="movie-icon">👨‍👩‍👧‍👦</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Family Adventure</h3>
-                    <p>⭐ 8.7 <span>•</span> 2026</p>
-                </div>
-            </article>
-
-
-            <article class="movie-card">
-                <div class="movie-image movie-bg-six">
-                    <span class="movie-icon">🏡</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button type="button" class="play-movie">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Home Again</h3>
-                    <p>⭐ 8.5 <span>•</span> 2025</p>
-                </div>
-            </article>
-
-        </div>
-    </section>
-
-
-    <!-- POPULAR TONIGHT -->
-
-    <section class="movies">
-
-        <div class="section-header">
-
-            <div>
-                <span class="section-label" data-i18n="tonight">TONIGHT</span>
-                <h2 data-i18n="popularTonight">Popular Tonight</h2>
-            </div>
-
-        </div>
-
-
-        <div class="movie-list">
-
-            <article class="movie-card">
-                <div
-                    class="movie-image movie-bg-five"
-                    data-title="Big Buck Bunny"
-                    data-video="https://download.blender.org/demo/movies/BBB/BBB-60fps-1080p.mp4"
-                >
-                    <span class="movie-icon">🍿</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button
-                            type="button"
-                            class="play-movie"
-                            data-title="Big Buck Bunny"
-                            data-video="https://download.blender.org/demo/movies/BBB/BBB-60fps-1080p.mp4"
-                        >
-                            ▶
-                        </button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Big Buck Bunny</h3>
-                    <p>⭐ 8.7 <span>•</span> 2008</p>
-                </div>
-            </article>
-
-
-            <article class="movie-card">
-                <div
-                    class="movie-image movie-bg-six"
-                    data-title="Sintel"
-                    data-video="https://download.blender.org/durian/trailer/sintel_trailer-480p.mp4"
-                >
-                    <span class="movie-icon">🍿</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button
-                            type="button"
-                            class="play-movie"
-                            data-title="Sintel"
-                            data-video="https://download.blender.org/durian/trailer/sintel_trailer-480p.mp4"
-                        >
-                            ▶
-                        </button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Sintel</h3>
-                    <p>⭐ 8.4 <span>•</span> 2010</p>
-                </div>
-            </article>
-
-        </div>
     </section>
 
 </section>
 
 
-<!-- =====================================================
-     SERIES
-===================================================== -->
+<!-- SERIES PAGE (series rows are loaded by movies-api.js) -->
 
 <section class="page" id="seriesPage">
 
     <div class="simple-page">
-
         <button class="back-button" data-back="moviesPage" type="button">
             ← <span data-i18n="back">Back</span>
         </button>
-
         <span class="section-label" data-i18n="explore">EXPLORE</span>
-
         <h1 data-i18n="series">Series</h1>
-
         <p data-i18n="seriesDescription">
             Discover your favorite series and find your next obsession.
         </p>
-
     </div>
-
-
-    <section class="movies">
-
-        <div class="section-header">
-
-            <div>
-                <span class="section-label" data-i18n="topPicks">TOP PICKS</span>
-                <h2 data-i18n="popularSeries">Popular Series</h2>
-            </div>
-
-        </div>
-
-
-        <div class="movie-list">
-
-            <article class="movie-card">
-                <div class="movie-image series-bg-one">
-                    <span class="movie-icon">📺</span>
-                    <span class="movie-quality">4K</span>
-
-                    <div class="movie-hover">
-                        <button type="button">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Series One</h3>
-                    <p>⭐ 9.0 <span>•</span> 2026</p>
-                </div>
-            </article>
-
-
-            <article class="movie-card">
-                <div class="movie-image series-bg-two">
-                    <span class="movie-icon">📺</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button type="button">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Series Two</h3>
-                    <p>⭐ 8.8 <span>•</span> 2026</p>
-                </div>
-            </article>
-
-
-            <article class="movie-card">
-                <div class="movie-image series-bg-three">
-                    <span class="movie-icon">📺</span>
-                    <span class="movie-quality">HD</span>
-
-                    <div class="movie-hover">
-                        <button type="button">▶</button>
-                    </div>
-                </div>
-
-                <div class="movie-info">
-                    <h3>Series Three</h3>
-                    <p>⭐ 8.6 <span>•</span> 2026</p>
-                </div>
-            </article>
-
-        </div>
-    </section>
 
 </section>
 
 
-<!-- =====================================================
-     WATCH TOGETHER
-===================================================== -->
+<!-- WATCH TOGETHER -->
 
 <section class="page" id="togetherPage">
 
     <div class="center-page">
-
         <button class="back-button" data-back="moviesPage" type="button">
             ← <span data-i18n="back">Back</span>
         </button>
-
         <div class="feature-icon">👥</div>
 
-        <span class="section-label" data-i18n="watchTogether">
-            WATCH TOGETHER
-        </span>
+        <span class="section-label" data-i18n="watchTogether">WATCH TOGETHER</span>
 
         <h1 data-i18n="neverWatchAlone">Never Watch Alone</h1>
 
@@ -1003,7 +133,6 @@
             </div>
 
             <div class="room-area">
-
                 <input
                     id="roomCode"
                     type="text"
@@ -1012,11 +141,9 @@
                     maxlength="8"
                     autocomplete="off"
                 >
-
                 <button class="secondary-button" id="joinRoom" type="button">
                     <span data-i18n="joinRoom">Join Room</span>
                 </button>
-
             </div>
 
             <p id="roomMessage" class="message"></p>
@@ -1028,43 +155,28 @@
 </section>
 
 
-<!-- =====================================================
-     ACCOUNT
-===================================================== -->
+<!-- ACCOUNT -->
 
 <section class="page" id="accountPage">
 
     <div class="center-page">
-
         <button class="back-button" data-back="moviesPage" type="button">
             ← <span data-i18n="back">Back</span>
         </button>
-
         <div class="feature-icon">👤</div>
 
-        <span class="section-label" data-i18n="yourAccount">
-            YOUR ACCOUNT
-        </span>
+        <span class="section-label" data-i18n="yourAccount">YOUR ACCOUNT</span>
 
-
-        <!-- ================= LOGIN FORM ================= -->
-
+        <!-- LOGIN FORM -->
         <div id="loginForm">
 
-            <h1 data-i18n="welcomeBack">
-                Welcome Back
-            </h1>
+            <h1 data-i18n="welcomeBack">Welcome Back</h1>
 
-            <p data-i18n="signInDescription">
-                Sign in to your Movies Tonight account.
-            </p>
+            <p data-i18n="signInDescription">Sign in to your Movies Tonight account.</p>
 
             <div class="account-box">
 
-                <label for="email" data-i18n="email">
-                    Email
-                </label>
-
+                <label for="email" data-i18n="email">Email</label>
                 <input
                     id="email"
                     type="email"
@@ -1073,11 +185,7 @@
                     autocomplete="email"
                 >
 
-
-                <label for="password" data-i18n="password">
-                    Password
-                </label>
-
+                <label for="password" data-i18n="password">Password</label>
                 <input
                     id="password"
                     type="password"
@@ -1086,28 +194,13 @@
                     autocomplete="current-password"
                 >
 
-
-                <button
-                    class="main-button full-button"
-                    id="loginButton"
-                    type="button"
-                >
-                    <span data-i18n="logIn">
-                        Log In
-                    </span>
+                <button class="main-button full-button" id="loginButton" type="button">
+                    <span data-i18n="logIn">Log In</span>
                 </button>
 
-
-                <button
-                    class="secondary-button full-button"
-                    id="showSignupButton"
-                    type="button"
-                >
-                    <span data-i18n="createAccount">
-                        Create Account
-                    </span>
+                <button class="secondary-button full-button" id="showSignupButton" type="button">
+                    <span data-i18n="createAccount">Create Account</span>
                 </button>
-
 
                 <p id="accountMessage" class="message"></p>
 
@@ -1115,31 +208,16 @@
 
         </div>
 
+        <!-- CREATE ACCOUNT FORM -->
+        <div id="signupForm" style="display: none;">
 
-        <!-- ================= CREATE ACCOUNT FORM ================= -->
+            <h1 data-i18n="createAccount">Create Account</h1>
 
-        <div
-            id="signupForm"
-            style="display: none;"
-        >
-
-            <h1 data-i18n="createAccount">
-                Create Account
-            </h1>
-
-            <p>
-                Create your own Movies Tonight account.
-            </p>
-
+            <p>Create your own Movies Tonight account.</p>
 
             <div class="account-box">
 
-                <!-- USERNAME -->
-
-                <label for="signupUsername">
-                    Username
-                </label>
-
+                <label for="signupUsername">Username</label>
                 <input
                     id="signupUsername"
                     type="text"
@@ -1148,13 +226,7 @@
                     autocomplete="username"
                 >
 
-
-                <!-- AGE -->
-
-                <label for="signupAge">
-                    Age
-                </label>
-
+                <label for="signupAge">Age</label>
                 <input
                     id="signupAge"
                     type="number"
@@ -1164,13 +236,7 @@
                     inputmode="numeric"
                 >
 
-
-                <!-- EMAIL -->
-
-                <label for="signupEmail">
-                    Email
-                </label>
-
+                <label for="signupEmail">Email</label>
                 <input
                     id="signupEmail"
                     type="email"
@@ -1178,13 +244,7 @@
                     autocomplete="email"
                 >
 
-
-                <!-- PASSWORD -->
-
-                <label for="signupPassword">
-                    Password
-                </label>
-
+                <label for="signupPassword">Password</label>
                 <input
                     id="signupPassword"
                     type="password"
@@ -1193,13 +253,7 @@
                     autocomplete="new-password"
                 >
 
-
-                <!-- CONFIRM PASSWORD -->
-
-                <label for="signupConfirmPassword">
-                    Confirm Password
-                </label>
-
+                <label for="signupConfirmPassword">Confirm Password</label>
                 <input
                     id="signupConfirmPassword"
                     type="password"
@@ -1208,28 +262,13 @@
                     autocomplete="new-password"
                 >
 
-
-                <!-- CREATE -->
-
-                <button
-                    class="main-button full-button"
-                    id="createAccountButton"
-                    type="button"
-                >
+                <button class="main-button full-button" id="createAccountButton" type="button">
                     ✨ Create Account
                 </button>
 
-
-                <!-- BACK -->
-
-                <button
-                    class="secondary-button full-button"
-                    id="showLoginButton"
-                    type="button"
-                >
+                <button class="secondary-button full-button" id="showLoginButton" type="button">
                     ← Back to Login
                 </button>
-
 
                 <p id="signupMessage" class="message"></p>
 
@@ -1242,139 +281,73 @@
 </section>
 
 
-<!-- =====================================================
-     SETTINGS
-===================================================== -->
+<!-- SETTINGS -->
 
 <section class="page" id="settingsPage">
 
     <div class="center-page">
-
         <button class="back-button" data-back="moviesPage" type="button">
             ← <span data-i18n="back">Back</span>
         </button>
-
-        <span class="section-label" data-i18n="preferences">
-            PREFERENCES
-        </span>
+        <span class="section-label" data-i18n="preferences">PREFERENCES</span>
 
         <h1 data-i18n="settings">Settings</h1>
 
-        <p data-i18n="settingsDescription">
-            Manage your Movies Tonight experience.
-        </p>
-
+        <p data-i18n="settingsDescription">Manage your Movies Tonight experience.</p>
 
         <div class="settings-card">
 
-            <!-- THEME -->
-
             <div class="setting-item">
-
                 <div>
-                    <h3>
-                        🌙 <span data-i18n="appearance">Appearance</span>
-                    </h3>
-
-                    <p data-i18n="appearanceDescription">
-                        Choose between dark and light mode.
-                    </p>
+                    <h3>🌙 <span data-i18n="appearance">Appearance</span></h3>
+                    <p data-i18n="appearanceDescription">Choose between dark and light mode.</p>
                 </div>
-
                 <label class="toggle">
-
                     <input
                         type="checkbox"
                         id="themeToggle"
                         aria-label="Dark mode"
                     >
-
                     <span></span>
-
                 </label>
-
             </div>
 
-
-            <!-- AUTOPLAY -->
-
             <div class="setting-item">
-
                 <div>
-                    <h3>
-                        🎬 <span data-i18n="autoplay">Autoplay</span>
-                    </h3>
-
-                    <p data-i18n="autoplayDescription">
-                        Automatically play the next episode.
-                    </p>
+                    <h3>🎬 <span data-i18n="autoplay">Autoplay</span></h3>
+                    <p data-i18n="autoplayDescription">Automatically play the next episode.</p>
                 </div>
-
                 <label class="toggle">
-
                     <input
                         type="checkbox"
                         id="autoplayToggle"
                         checked
                     >
-
                     <span></span>
-
                 </label>
-
             </div>
 
-
-            <!-- NOTIFICATIONS -->
-
             <div class="setting-item">
-
                 <div>
-                    <h3>
-                        🔔 <span data-i18n="notifications">Notifications</span>
-                    </h3>
-
-                    <p data-i18n="notificationsDescription">
-                        Receive updates about new releases.
-                    </p>
+                    <h3>🔔 <span data-i18n="notifications">Notifications</span></h3>
+                    <p data-i18n="notificationsDescription">Receive updates about new releases.</p>
                 </div>
-
                 <label class="toggle">
-
                     <input
                         type="checkbox"
                         id="notificationsToggle"
                         checked
                     >
-
                     <span></span>
-
                 </label>
-
             </div>
 
-
-            <!-- LANGUAGE -->
-
-            <button
-                class="secondary-button full-button"
-                id="openLanguageSettings"
-                type="button"
-            >
-                🌐 <span data-i18n="languageSubtitles">
-                    Language & Subtitles
-                </span>
+            <button class="secondary-button full-button" id="openLanguageSettings" type="button">
+                🌐 <span data-i18n="languageSubtitles">Language &amp; Subtitles</span>
             </button>
 
-
-            <button
-                class="main-button full-button"
-                id="saveSettings"
-                type="button"
-            >
-                <span data-i18n="saveSettings">
-                    Save Settings
-                </span>
+            <button class="main-button full-button" id="saveSettings" type="button">
+                <span data-i18n="saveSettings">Save Settings</span>
             </button>
 
             <p id="settingsMessage" class="message"></p>
@@ -1386,40 +359,24 @@
 </section>
 
 
-<!-- =====================================================
-     NOTIFICATIONS
-===================================================== -->
+<!-- NOTIFICATIONS -->
 
 <section class="page" id="notificationsPage">
 
     <div class="center-page">
-
         <button class="back-button" data-back="moviesPage" type="button">
             ← <span data-i18n="back">Back</span>
         </button>
-
-        <span class="section-label" data-i18n="updates">
-            UPDATES
-        </span>
+        <span class="section-label" data-i18n="updates">UPDATES</span>
 
         <h1 data-i18n="notifications">Notifications</h1>
 
-        <p data-i18n="notificationsPageDescription">
-            Your latest notifications will appear here.
-        </p>
+        <p data-i18n="notificationsPageDescription">Your latest notifications will appear here.</p>
 
         <div class="empty-state">
-
             <div>🔔</div>
-
-            <h3 data-i18n="noNotifications">
-                No notifications yet
-            </h3>
-
-            <p data-i18n="noNotificationsDescription">
-                We'll let you know when something important happens.
-            </p>
-
+            <h3 data-i18n="noNotifications">No notifications yet</h3>
+            <p data-i18n="noNotificationsDescription">We'll let you know when something important happens.</p>
         </div>
 
     </div>
@@ -1427,9 +384,7 @@
 </section>
 
 
-<!-- =====================================================
-     LANGUAGE & SUBTITLES
-===================================================== -->
+<!-- LANGUAGE & SUBTITLES -->
 
 <section class="page" id="languagePage">
 
@@ -1437,54 +392,26 @@
 
         <div class="settings-header">
 
-            <button
-                class="back-button"
-                data-back="settingsPage"
-                type="button"
-                aria-label="Back"
-            >
+            <button class="back-button" data-back="settingsPage" type="button" aria-label="Back">
                 ← <span data-i18n="back">Back</span>
             </button>
 
             <div>
-
-                <span class="section-label" data-i18n="preferences">
-                    PREFERENCES
-                </span>
-
-                <h1 data-i18n="languageSubtitles">
-                    Language & Subtitles
-                </h1>
-
-                <p data-i18n="languageDescription">
-                    Customize your viewing experience.
-                </p>
-
+                <span class="section-label" data-i18n="preferences">PREFERENCES</span>
+                <h1 data-i18n="languageSubtitles">Language &amp; Subtitles</h1>
+                <p data-i18n="languageDescription">Customize your viewing experience.</p>
             </div>
 
         </div>
 
-
         <div class="language-card">
 
-            <!-- APP LANGUAGE -->
-
             <div class="setting-row">
-
                 <div>
-                    <h3>
-                        🌐 <span data-i18n="appLanguage">
-                            App Language
-                        </span>
-                    </h3>
-
-                    <p data-i18n="appLanguageDescription">
-                        Choose the language of Movies Tonight.
-                    </p>
+                    <h3>🌐 <span data-i18n="appLanguage">App Language</span></h3>
+                    <p data-i18n="appLanguageDescription">Choose the language of Movies Tonight.</p>
                 </div>
-
                 <select id="languageSelect">
-
                     <option value="English">English</option>
                     <option value="Arabic">العربية</option>
                     <option value="Portuguese">Português</option>
@@ -1554,22 +481,12 @@
                     <option value="Khmer">ខ្មែរ</option>
                     <option value="Lao">ລາວ</option>
                     <option value="Burmese">မြန်မာ</option>
-
                 </select>
-
             </div>
-
-
-            <!-- LANGUAGE SEARCH -->
 
             <div class="language-search">
 
-                <label
-                    for="languageSearch"
-                    data-i18n="searchLanguage"
-                >
-                    🔎 Search Language
-                </label>
+                <label for="languageSearch" data-i18n="searchLanguage">🔎 Search Language</label>
 
                 <input
                     type="text"
@@ -1579,32 +496,16 @@
                     autocomplete="off"
                 >
 
-                <div
-                    id="languageSearchResults"
-                    class="language-search-results"
-                ></div>
+                <div id="languageSearchResults" class="language-search-results"></div>
 
             </div>
 
-
-            <!-- SUBTITLE -->
-
             <div class="setting-row">
-
                 <div>
-                    <h3>
-                        💬 <span data-i18n="subtitleLanguage">
-                            Subtitle Language
-                        </span>
-                    </h3>
-
-                    <p data-i18n="subtitleDescription">
-                        Your preferred subtitle language.
-                    </p>
+                    <h3>💬 <span data-i18n="subtitleLanguage">Subtitle Language</span></h3>
+                    <p data-i18n="subtitleDescription">Your preferred subtitle language.</p>
                 </div>
-
                 <select id="subtitleSelect">
-
                     <option value="Arabic">Arabic</option>
                     <option value="English">English</option>
                     <option value="Lithuanian">Lithuanian</option>
@@ -1662,34 +563,16 @@
                     <option value="Khmer">Khmer</option>
                     <option value="Lao">Lao</option>
                     <option value="Burmese">Burmese</option>
-
                 </select>
-
             </div>
-
-
-            <!-- AUDIO -->
 
             <div class="setting-row">
-
                 <div>
-                    <h3>
-                        🔊 <span data-i18n="audioLanguage">
-                            Audio Language
-                        </span>
-                    </h3>
-
-                    <p data-i18n="audioDescription">
-                        Your preferred audio language.
-                    </p>
+                    <h3>🔊 <span data-i18n="audioLanguage">Audio Language</span></h3>
+                    <p data-i18n="audioDescription">Your preferred audio language.</p>
                 </div>
-
                 <select id="audioSelect">
-
-                    <option value="Original Language">
-                        Original Language
-                    </option>
-
+                    <option value="Original Language">Original Language</option>
                     <option value="Arabic">Arabic</option>
                     <option value="English">English</option>
                     <option value="Lithuanian">Lithuanian</option>
@@ -1747,20 +630,11 @@
                     <option value="Khmer">Khmer</option>
                     <option value="Lao">Lao</option>
                     <option value="Burmese">Burmese</option>
-
                 </select>
-
             </div>
 
-
-            <button
-                class="main-button save-button"
-                id="saveLanguage"
-                type="button"
-            >
-                <span data-i18n="savePreferences">
-                    Save Preferences
-                </span>
+            <button class="main-button save-button" id="saveLanguage" type="button">
+                <span data-i18n="savePreferences">Save Preferences</span>
             </button>
 
             <p id="languageMessage" class="message"></p>
@@ -1772,61 +646,36 @@
 </section>
 
 
-<!-- =====================================================
-     PRIVACY
-===================================================== -->
+<!-- PRIVACY -->
 
 <section class="page" id="privacyPage">
 
     <div class="center-page">
-
         <button class="back-button" data-back="moviesPage" type="button">
             ← <span data-i18n="back">Back</span>
         </button>
-
-        <span class="section-label" data-i18n="security">
-            SECURITY
-        </span>
+        <span class="section-label" data-i18n="security">SECURITY</span>
 
         <h1 data-i18n="privacy">Privacy</h1>
 
-        <p data-i18n="privacyDescription">
-            Manage your privacy and security settings.
-        </p>
+        <p data-i18n="privacyDescription">Manage your privacy and security settings.</p>
 
         <div class="privacy-card">
 
             <div class="privacy-item">
-
                 <span>🔒</span>
-
                 <div>
-                    <h3 data-i18n="accountPrivacy">
-                        Account Privacy
-                    </h3>
-
-                    <p data-i18n="accountPrivacyDescription">
-                        Your account information is private.
-                    </p>
+                    <h3 data-i18n="accountPrivacy">Account Privacy</h3>
+                    <p data-i18n="accountPrivacyDescription">Your account information is private.</p>
                 </div>
-
             </div>
 
-
             <div class="privacy-item">
-
                 <span>🛡️</span>
-
                 <div>
-                    <h3 data-i18n="secureExperience">
-                        Secure Experience
-                    </h3>
-
-                    <p data-i18n="secureExperienceDescription">
-                        We're building a safe and secure viewing experience.
-                    </p>
+                    <h3 data-i18n="secureExperience">Secure Experience</h3>
+                    <p data-i18n="secureExperienceDescription">We're building a safe and secure viewing experience.</p>
                 </div>
-
             </div>
 
         </div>
@@ -1836,36 +685,24 @@
 </section>
 
 
-<!-- =====================================================
-     HELP
-===================================================== -->
+<!-- HELP -->
 
 <section class="page" id="helpPage">
 
     <div class="center-page">
-
         <button class="back-button" data-back="moviesPage" type="button">
             ← <span data-i18n="back">Back</span>
         </button>
-
         <div class="feature-icon">❓</div>
 
-        <span class="section-label" data-i18n="support">
-            SUPPORT
-        </span>
+        <span class="section-label" data-i18n="support">SUPPORT</span>
 
-        <h1 data-i18n="helpSupport">
-            Help & Support
-        </h1>
+        <h1 data-i18n="helpSupport">Help &amp; Support</h1>
 
-        <p data-i18n="helpDescription">
-            Need help? Our support center will be available soon.
-        </p>
+        <p data-i18n="helpDescription">Need help? Our support center will be available soon.</p>
 
         <button class="main-button" id="contactSupport" type="button">
-            <span data-i18n="contactSupport">
-                Contact Support
-            </span>
+            <span data-i18n="contactSupport">Contact Support</span>
         </button>
 
     </div>
@@ -1873,27 +710,19 @@
 </section>
 
 
-<!-- =====================================================
-     DELETE
-===================================================== -->
+<!-- DELETE -->
 
 <section class="page" id="deletePage">
 
     <div class="center-page">
-
         <button class="back-button" data-back="moviesPage" type="button">
             ← <span data-i18n="back">Back</span>
         </button>
-
         <div class="danger-icon">⚠</div>
 
-        <span class="section-label danger-label" data-i18n="dangerZone">
-            DANGER ZONE
-        </span>
+        <span class="section-label danger-label" data-i18n="dangerZone">DANGER ZONE</span>
 
-        <h1 data-i18n="deleteAccount">
-            Delete Account
-        </h1>
+        <h1 data-i18n="deleteAccount">Delete Account</h1>
 
         <p data-i18n="deleteDescription">
             Deleting your account is a serious action and
@@ -1902,19 +731,10 @@
 
         <div class="danger-card">
 
-            <p data-i18n="deleteWarning">
-                Please make sure you really want to continue.
-            </p>
+            <p data-i18n="deleteWarning">Please make sure you really want to continue.</p>
 
-            <button
-                class="delete-button"
-                id="confirmDelete"
-                type="button"
-            >
-                🗑️
-                <span data-i18n="deleteMyAccount">
-                    Delete My Account
-                </span>
+            <button class="delete-button" id="confirmDelete" type="button">
+                🗑️ <span data-i18n="deleteMyAccount">Delete My Account</span>
             </button>
 
             <p id="deleteMessage" class="message"></p>
@@ -1926,50 +746,20 @@
 </section>
 
 
-<!-- =====================================================
-     VIDEO PLAYER
-===================================================== -->
+<!-- VIDEO PLAYER -->
 
-<section
-    class="video-player-section"
-    id="videoPlayerSection"
->
+<section class="video-player-section" id="videoPlayerSection">
 
     <div class="video-player-box">
 
-        <button
-            class="close-video"
-            id="closeVideo"
-            type="button"
-            aria-label="Close video"
-        >
-            ×
-        </button>
+        <button class="close-video" id="closeVideo" type="button" aria-label="Close video">×</button>
 
-        <video
-            id="moviePlayer"
-            controls
-            playsinline
-            preload="metadata"
-        ></video>
+        <video id="moviePlayer" controls playsinline preload="metadata"></video>
 
         <div class="video-info">
-
-            <span class="section-label" data-i18n="nowPlaying">
-                NOW PLAYING
-            </span>
-
-            <h2 id="videoTitle">
-                Movie
-            </h2>
-
-            <p
-                id="videoDescription"
-                data-i18n="videoDescription"
-            >
-                Enjoy your movie on Movies Tonight.
-            </p>
-
+            <span class="section-label" data-i18n="nowPlaying">NOW PLAYING</span>
+            <h2 id="videoTitle">Movie</h2>
+            <p id="videoDescription" data-i18n="videoDescription">Enjoy your movie on Movies Tonight.</p>
         </div>
 
     </div>
@@ -1979,9 +769,7 @@
 </main>
 
 
-<!-- =====================================================
-     PROFILE
-===================================================== -->
+<!-- PROFILE -->
 
 <section class="profile-section" id="profileSection">
 
@@ -2009,165 +797,82 @@
 
 </div>
 
-            <button
-                class="close-profile"
-                id="closeProfile"
-                type="button"
-                aria-label="Close profile"
-            >
-                ×
-            </button>
+            <button class="close-profile" id="closeProfile" type="button" aria-label="Close profile">×</button>
 
         </div>
-
 
         <div class="profile-menu">
 
             <button data-profile-page="accountPage" type="button">
                 <span>👤</span>
-
                 <div>
-                    <strong data-i18n="account">
-                        Account
-                    </strong>
-
-                    <small data-i18n="accountMenuDescription">
-                        Sign in and manage account
-                    </small>
+                    <strong data-i18n="account">Account</strong>
+                    <small data-i18n="accountMenuDescription">Sign in and manage account</small>
                 </div>
-
                 <b>›</b>
             </button>
-
 
             <button data-profile-page="settingsPage" type="button">
                 <span>⚙️</span>
-
                 <div>
-                    <strong data-i18n="settings">
-                        Settings
-                    </strong>
-
-                    <small data-i18n="settingsMenuDescription">
-                        Manage your preferences
-                    </small>
+                    <strong data-i18n="settings">Settings</strong>
+                    <small data-i18n="settingsMenuDescription">Manage your preferences</small>
                 </div>
-
                 <b>›</b>
             </button>
-
 
             <button data-profile-page="notificationsPage" type="button">
                 <span>🔔</span>
-
                 <div>
-                    <strong data-i18n="notifications">
-                        Notifications
-                    </strong>
-
-                    <small data-i18n="notificationsMenuDescription">
-                        View your notifications
-                    </small>
+                    <strong data-i18n="notifications">Notifications</strong>
+                    <small data-i18n="notificationsMenuDescription">View your notifications</small>
                 </div>
-
                 <b>›</b>
             </button>
-
 
             <button data-profile-page="languagePage" type="button">
                 <span>🌐</span>
-
                 <div>
-                    <strong data-i18n="languageSubtitles">
-                        Language & Subtitles
-                    </strong>
-
-                    <small data-i18n="languageMenuDescription">
-                        Customize languages
-                    </small>
+                    <strong data-i18n="languageSubtitles">Language &amp; Subtitles</strong>
+                    <small data-i18n="languageMenuDescription">Customize languages</small>
                 </div>
-
                 <b>›</b>
             </button>
-
 
             <button data-profile-page="privacyPage" type="button">
                 <span>🔒</span>
-
                 <div>
-                    <strong data-i18n="privacy">
-                        Privacy
-                    </strong>
-
-                    <small data-i18n="privacyMenuDescription">
-                        Security and privacy
-                    </small>
+                    <strong data-i18n="privacy">Privacy</strong>
+                    <small data-i18n="privacyMenuDescription">Security and privacy</small>
                 </div>
-
                 <b>›</b>
             </button>
-
 
             <button data-profile-page="helpPage" type="button">
                 <span>❓</span>
-
                 <div>
-                    <strong data-i18n="helpSupport">
-                        Help & Support
-                    </strong>
-
-                    <small data-i18n="helpMenuDescription">
-                        Get help
-                    </small>
+                    <strong data-i18n="helpSupport">Help &amp; Support</strong>
+                    <small data-i18n="helpMenuDescription">Get help</small>
                 </div>
-
                 <b>›</b>
             </button>
-
 
             <button id="profileLogout" type="button">
-
                 <span>🚪</span>
-
                 <div>
-
-                    <strong data-i18n="logOut">
-                        Log Out
-                    </strong>
-
-                    <small data-i18n="logoutDescription">
-                        Sign out of your account
-                    </small>
-
+                    <strong data-i18n="logOut">Log Out</strong>
+                    <small data-i18n="logoutDescription">Sign out of your account</small>
                 </div>
-
                 <b>›</b>
-
             </button>
 
-
-            <button
-                class="delete-account"
-                data-profile-page="deletePage"
-                type="button"
-            >
-
+            <button class="delete-account" data-profile-page="deletePage" type="button">
                 <span>🗑️</span>
-
                 <div>
-
-                    <strong data-i18n="deleteAccount">
-                        Delete Account
-                    </strong>
-
-                    <small data-i18n="deleteMenuDescription">
-                        Permanently delete your account
-                    </small>
-
+                    <strong data-i18n="deleteAccount">Delete Account</strong>
+                    <small data-i18n="deleteMenuDescription">Permanently delete your account</small>
                 </div>
-
                 <b>›</b>
-
             </button>
 
         </div>
@@ -2177,30 +882,26 @@
 </section>
 
 
-<!-- =====================================================
-     FOOTER
-===================================================== -->
+<!-- FOOTER -->
 
 <footer>
 
-    <div class="footer-logo">
-        MOVIES TONIGHT
-    </div>
+    <div class="footer-logo">MOVIES TONIGHT</div>
 
-    <p>
-        © 2026 Movies Tonight. All rights reserved.
-    </p>
+    <p>© 2026 Movies Tonight. All rights reserved.</p>
 
 </footer>
 
 
-<!-- =====================================================
-     SUPABASE
-===================================================== -->
+<!-- SUPABASE -->
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
 <script src="script.js"></script>
+
+<!-- REAL MOVIES + SERIES: paste your TMDB API key between the quotes -->
+<script>window.TMDB_KEY = "PUT_YOUR_TMDB_API_KEY_HERE";</script>
+<script src="movies-api.js"></script>
 
 </body>
 </html>
